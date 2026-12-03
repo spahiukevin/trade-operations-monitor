@@ -18,3 +18,9 @@ validation_report.csv
 settlement_report.csv
 exceptions_report.csv
 reconciliation_report.csv
+# Secrets and environment variables
+.streamlit/secrets.toml
+.env
+.env.*
+# Database migration files
+neon_migration.sql

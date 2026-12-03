@@ -1,19 +1,31 @@
-
+import os
 import psycopg2
 import pandas as pd
 
 
 def get_connection():
+    database_url = os.environ.get("DATABASE_URL")
 
-    connection = psycopg2.connect(
+    if not database_url:
+        try:
+            import streamlit as st
+            database_url = st.secrets.get("DATABASE_URL")
+        except Exception:
+            database_url = None
+
+    if database_url:
+        return psycopg2.connect(
+            database_url,
+            sslmode="require",
+            options="-c search_path=public"
+    )
+
+    return psycopg2.connect(
         database="trade_operations",
         user="kevinspahiu",
         host="localhost",
         port="5432"
     )
-
-    return connection
-
 
 def get_all_trades():
 
