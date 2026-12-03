@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# macOS
+.DS_Store
+
+# Backup datasets
+*_backup.csv
+
+# Generated reports
+validation_report.csv
+settlement_report.csv
+exceptions_report.csv
+reconciliation_report.csv
