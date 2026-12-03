@@ -19,6 +19,20 @@ The system processes **500 synthetic trade transactions** across three months an
 - **Interactive Dashboard:** Displays operational KPIs, trade information, settlement results, and reconciliation issues.
 - **Automated Testing:** Uses pytest to verify core business logic and database operations.
 
+## Dashboard Preview
+
+### Operations Overview & Analytics
+
+The dashboard provides an overview of trade volumes, settlement outcomes, and reconciliation discrepancies.
+
+![Operations Overview](screenshots/dashboard-overview.png)
+
+### Trade Register
+
+The trade register provides searchable trade records with filters for trade status and asset class.
+
+![Trade Register](screenshots/trade-register.png)
+
 ## Technology Stack
 
 | Technology | Purpose |
