@@ -16,8 +16,7 @@ def get_connection():
     if database_url:
         return psycopg2.connect(
             database_url,
-            sslmode="require",
-            options="-c search_path=public"
+            sslmode="require"
     )
 
     return psycopg2.connect(
