@@ -44,6 +44,41 @@ The trade register provides searchable trade records with filters for trade stat
 | Streamlit | Interactive dashboard |
 | pytest | Automated testing |
 
+## Technical Skills Demonstrated
+
+### Programming & Data Processing
+- Python programming and modular application design
+- Data manipulation and analysis using Pandas
+- CSV data ingestion and processing
+- Automated data validation and quality checks
+
+### Securities Operations
+- Trade lifecycle processing
+- BUY and SELL transaction handling
+- Settlement status monitoring
+- Cash and securities balance simulation
+- Failed and rejected trade identification
+- Exception management and operational follow-up
+- Custodian reconciliation
+- Identification of cash, quantity, and status discrepancies
+
+### Database & Data Management
+- PostgreSQL database design and integration
+- SQL queries and relational data management
+- Python database connectivity using psycopg2
+- Data persistence and database operations
+
+### Testing & Automation
+- Automated testing with pytest
+- Unit testing of business logic
+- Automated processing pipeline
+- Reproducible synthetic dataset generation
+
+### Reporting & Visualization
+- Interactive dashboards using Streamlit
+- Operational KPI monitoring
+- Data visualization and reconciliation reporting
+
 ## System Architecture
 
 ```text
